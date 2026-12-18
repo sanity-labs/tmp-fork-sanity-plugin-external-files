@@ -1,7 +1,7 @@
 import {
   SchemaConfigOptions,
   VendorConfiguration,
-} from 'sanity-plugin-external-files'
+} from '@jkmadison/sanity-plugin-external-files'
 import {
   LockIcon,
   PinIcon,

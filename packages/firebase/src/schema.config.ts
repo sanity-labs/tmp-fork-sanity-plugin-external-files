@@ -1,5 +1,5 @@
 import { LockIcon, LinkIcon } from '@sanity/icons'
-import { VendorConfiguration } from 'sanity-plugin-external-files'
+import { VendorConfiguration } from '@jkmadison/sanity-plugin-external-files'
 
 export const schemaConfig = {
   title: 'Media file hosted in Firebase',

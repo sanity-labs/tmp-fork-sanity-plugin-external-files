@@ -14,7 +14,7 @@ import AudioIcon from './AudioIcon'
 import FileMetadata from './FileMetadata'
 import VideoIcon from './VideoIcon'
 import WaveformDisplay from './WaveformDisplay'
-import styled from 'styled-components'
+import { styled } from 'styled-components'
 import { useDataset, useProjectId } from 'sanity'
 
 export interface MediaPreview {

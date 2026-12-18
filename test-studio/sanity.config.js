@@ -1,7 +1,7 @@
 import {visionTool} from '@sanity/vision'
 import {defineConfig} from 'sanity'
 import {digitalOceanFiles} from 'sanity-plugin-digital-ocean-files'
-import {deskTool} from 'sanity/desk'
+import {structureTool} from 'sanity/structure'
 import {schemaTypes} from './schemas'
 
 export default defineConfig({
@@ -12,7 +12,7 @@ export default defineConfig({
   dataset: process.env.SANITY_STUDIO_DATASET,
 
   plugins: [
-    deskTool(),
+    structureTool(),
     visionTool(),
     digitalOceanFiles({
       toolTitle: 'Media Library',

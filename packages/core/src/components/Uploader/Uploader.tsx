@@ -52,7 +52,7 @@ const Uploader: React.FC<UploaderProps> = (props) => {
   return (
     <Container width={2}>
       <Stack space={4}>
-        <input {...getInputProps()} />
+        <input {...(getInputProps() as any)} />
         {props.chosenFile ? (
           <MediaPreview file={props.chosenFile} context="input" />
         ) : (

@@ -1,4 +1,4 @@
-import { VendorConfiguration } from 'sanity-plugin-external-files'
+import { VendorConfiguration } from '@jkmadison/sanity-plugin-external-files'
 import getFirebaseClient, { FirebaseCredentials } from './getFirebaseClient'
 
 const uploadFile: VendorConfiguration['uploadFile'] = ({

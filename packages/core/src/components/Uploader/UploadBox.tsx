@@ -64,7 +64,7 @@ const UploadBox: React.FC<UploadBox> = (props) => {
       <input
         ref={inputRef}
         id="drop-file"
-        {...getInputProps()}
+        {...(getInputProps() as any)}
         disabled={!['idle', 'retry', 'failure'].includes(state.value as any)}
       />
       <Stack space={3}>

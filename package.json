@@ -25,7 +25,7 @@
     "@manypkg/cli": "latest",
     "prettier": "latest",
     "turbo": "latest",
-    "typescript": "latest"
+    "typescript": "^6.0.3"
   },
   "bugs": {
     "url": "https://github.com/hdoro/sanity-plugin-external-files/issues"

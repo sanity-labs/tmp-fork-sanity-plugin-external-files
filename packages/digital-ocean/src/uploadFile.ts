@@ -1,4 +1,4 @@
-import { VendorConfiguration } from 'sanity-plugin-external-files'
+import { VendorConfiguration } from '@jkmadison/sanity-plugin-external-files'
 import { DigitalOceanCredentials } from '.'
 
 const uploadFile: VendorConfiguration<DigitalOceanCredentials>['uploadFile'] =
